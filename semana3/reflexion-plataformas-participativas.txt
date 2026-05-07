@@ -6,7 +6,9 @@ Nombre de la rama:
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
-¿Por qué una plataforma participativa debe permitir consultar información y también enviar propuestas o mensajes de la comunidad?
+¿Por qué una plataforma participativa debe permitir
+ consultar información y también enviar propuestas
+  o mensajes de la comunidad?
 
 En tu respuesta menciona al menos dos de estas ideas:
 
@@ -19,3 +21,10 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 
 Respuesta:
+una plataforma debe permitir consultar informacion ya que 
+con esto se hace posible el acceso a la informacion 
+y que la informacion publicada sea transparente. al permitir
+enviar propuestas se fomenta la participacion ciudadano
+generando la confianza entre los usuarios de la plataforma
+para que asi alla mas libertad de exprecion y por medio 
+de esta se genera responsabilidad digital. 

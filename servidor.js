@@ -8,7 +8,7 @@ const servidor = http.createServer((request, response) => {
 
   if (request.method === "GET" && request.url === "/") {
     response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" })
-    response.write("Bienvenida comunidad. Este es el servidor de participación.")
+    response.write("Bienvenida comunidad del pacifico colombiano. Este es el servidor de participación.")
     response.end()
     return
   }
