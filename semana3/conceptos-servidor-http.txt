@@ -1,47 +1,52 @@
 Conceptos básicos de servidor y HTTP – Semana 3 Día 5
 
-Nombre del estudiante:
+Nombre del estudiante:carolina fuentes bello
 Fecha:
-Nombre de la rama:
+Nombre de la rama:carolina_fuentes_bello
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un cliente en la web?
 
 Respuesta:
-
+el cliente es el dispositivo que solicita la informacion al servidor
 2. ¿Qué es un servidor?
 
-Respuesta:
+Respuesta:el servidor en donde se alamcena la informacion y la procesa
+para responderla a los clientes
 
 3. ¿Qué es HTTP explicado de forma sencilla?
 
-Respuesta:
+Respuesta:es el conjunto de reglas que define cómo se 
+envían y reciben los mensajes en la web.
 
 4. ¿Qué es una request o solicitud?
 
 Respuesta:
-
+es el mensaje que el cliente envía al 
+servidor para pedir que ocurra algo.
 5. ¿Qué es una response o respuesta?
 
-Respuesta:
+Respuesta:es el paquete de datos que el servidor envía
+ de vuelta al cliente tras recibir una solicitud.
 
 6. ¿Para qué sirve el método GET?
 
-Respuesta:
+Respuesta:para solisitar y traer los datos 
 
 7. ¿Para qué sirve el método POST?
 
 Respuesta:
-
+sirve para enviar o crear informacion
 8. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta:levanta el servidor 
 
 9. ¿Qué mensaje viste al abrir http://localhost:3000?
 
-Respuesta:
+Respuesta:Bienvenida comunidad del pacifico colombiano. Este es el servidor de participación.
 
 10. ¿Cómo se relaciona un servidor con una plataforma participativa?
 
-Respuesta:
+Respuesta:se relaciona en que el servidor es el cerebro central que recibe las ideas de cada participante, 
+las organiza y las reparte para que todos vean lo mismo.
