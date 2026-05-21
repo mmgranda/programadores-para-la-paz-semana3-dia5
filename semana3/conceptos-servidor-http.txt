@@ -1,47 +1,55 @@
 Conceptos básicos de servidor y HTTP – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angelica Tejera Utria
+Fecha: 21/05/26
+Nombre de la rama: angelica_tejera
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un cliente en la web?
 
-Respuesta:
+Respuesta: Es el software que realiza la petición para obtener o enviar información.
+Básicamente, es quien pregunta o pide algo.
 
 2. ¿Qué es un servidor?
 
-Respuesta:
+Respuesta: Es el programa que siempre está encendido esperando a que alguien le pida algo.
+Cuando recibe una petición, la procesa y envía una respuesta.
 
 3. ¿Qué es HTTP explicado de forma sencilla?
 
-Respuesta:
+Respuesta: Es el idioma o conjunto de reglas que usan el cliente y el servidor para entenderse.
 
 4. ¿Qué es una request o solicitud?
 
-Respuesta:
+Respuesta: Es el paquete de datos que el cliente envía al servidor. Contiene instrucciones sobre qué quiere hacer
 
 5. ¿Qué es una response o respuesta?
 
-Respuesta:
+Respuesta: Es lo que el servidor devuelve al cliente tras procesar la solicitud. Puede ser un mensaje de confirmación
+o los datos que el cliente pidió.
 
 6. ¿Para qué sirve el método GET?
 
-Respuesta:
+Respuesta: Se usa para obtener o solicitar información del servidor
 
 7. ¿Para qué sirve el método POST?
 
-Respuesta:
+Respuesta: Se usa para enviar información al servidor, generalmente para crear o guardar algo nuevo.
+A diferencia de GET, POST permite enviar un "cuerpo" con datos adjuntos.
 
 8. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: Es un atajo configurado en package.json 
+En lugar de escribir node servidor.js cada vez, npm start ejecuta automáticamente ese comando.
+
 
 9. ¿Qué mensaje viste al abrir http://localhost:3000?
 
-Respuesta:
+Respuesta: Bienvenida comunidad. Este es el servidor de participación.
 
 10. ¿Cómo se relaciona un servidor con una plataforma participativa?
 
-Respuesta:
+Respuesta: El servidor funciona como el cerebro y la infraestructura central de una plataforma participativa.
+Sin él, la plataforma no podría existir como un espacio común.
+Gracias al servidor, los usuarios pueden conectarse, enviar opiniones, votar, compartir datos y acceder a contenidos en tiempo real.
