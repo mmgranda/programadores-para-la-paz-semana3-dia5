@@ -1,8 +1,8 @@
 Reflexión sobre plataformas participativas – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angelica Tejera Utria
+Fecha: 21/05/26
+Nombre de la rama: angelica_tejera
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,11 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 
 Respuesta:
+Una plataforma participativa debe permitir consultar información y también enviar propuestas de la comunidad.
+Esto fortalece la participación ciudadana porque las personas pueden expresar sus opiniones y necesidades.
+Además, facilita el acceso a la información de manera rápida y organizada.
+Cuando la información es clara, las personas entienden mejor los problemas y las soluciones.
+También ayuda a crear confianza comunitaria entre ciudadanos y organizaciones.
+La recepción de propuestas permite que todos contribuyan al mejoramiento de la comunidad.
+De igual forma, promueve la transparencia y la responsabilidad digital en el manejo de la información.
+Por eso, estas plataformas son importantes para mantener una comunicación abierta y participativa.
